@@ -1,260 +1,333 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prontuário em Dia — Organize sua saúde</title>
-  <meta name="description" content="Aplicativo Prontuário em Dia: organize consultas, exames, vacinas e remédios em um só lugar e receba lembretes no momento certo." />
+  <meta name="description" content="Organize consultas, exames, vacinas, medicamentos e cuidados da família com o aplicativo Prontuário em Dia.">
+  <link rel="canonical" href="https://prontuarioemdia.com.br/">
 
-  <!-- Social -->
-  <meta property="og:title" content="Prontuário em Dia" />
-  <meta property="og:description" content="Seu prontuário pessoal, simples e organizado." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="og-image.png" />
-  <meta property="og:locale" content="pt_BR" />
-  <meta property="og:url" content="https://prontuarioemdia.com.br/" />
-  <link rel="canonical" href="https://prontuarioemdia.com.br/" />
+  <meta property="og:title" content="Prontuário em Dia">
+  <meta property="og:description" content="Organize sua saúde e de quem você ama.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://prontuarioemdia.com.br/">
+  <meta property="og:image" content="https://prontuarioemdia.com.br/assets/og-image.png">
+  <meta property="og:locale" content="pt_BR">
 
-  <link rel="icon" href="favicon.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
 
-  <style>
-    :root{
-      --blue-900:#0e3a66; --blue-700:#1f5c97; --blue-100:#e7f0fa;
-      --green-700:#2c9141; --green-500:#39b54a; --green-100:#e8f6ec;
-      --gray-900:#1f2937; --gray-700:#374151; --gray-500:#6b7280;
-      --gray-200:#e5e7eb; --gray-100:#f7f9fc;
-      --shadow-1:0 10px 30px rgba(15,58,102,.10);
-      --shadow-2:0 6px 20px rgba(57,181,74,.14);
-      --radius:16px;
-    }
-    *{box-sizing:border-box}
-    body{margin:0; font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif; color:var(--gray-900); background:var(--gray-100); line-height:1.6}
-    a{color:var(--blue-700); text-decoration:none} a:hover{text-decoration:underline}
-    .container{max-width:1100px; margin:0 auto; padding:0 20px}
-    header{position:sticky; top:0; z-index:20; background:rgba(255,255,255,.85); backdrop-filter:saturate(180%) blur(6px); border-bottom:1px solid var(--gray-200)}
-    .nav{display:flex; align-items:center; justify-content:space-between; height:72px}
-    .brand{display:flex; align-items:center; gap:10px; font-weight:800; color:var(--blue-900)}
-    .brand img{height:36px; width:auto}
-    .nav ul{display:flex; gap:16px; list-style:none; padding:0; margin:0}
-    .nav a{font-weight:600; color:var(--gray-900); padding:8px 10px; border-radius:10px}
-    .nav a:hover{background:var(--blue-100)}
-    .hero{background: radial-gradient(900px 420px at 5% 0%, var(--blue-100), transparent 60%), radial-gradient(900px 400px at 100% 0%, var(--green-100), transparent 60%); padding:84px 0 56px}
-    .hero-card{background:#fff; border:1px solid var(--gray-200); border-radius:18px; box-shadow:var(--shadow-1); padding:34px; display:grid; grid-template-columns:1.1fr .9fr; gap:28px}
-    .hero h1{font-size:clamp(1.9rem,1.2rem + 2.5vw,3rem); line-height:1.2; margin:.25rem 0 .75rem}
-    .hero p{font-size:1.125rem; color:var(--gray-700); margin-top:0}
-    .tag{display:inline-block; background:var(--green-100); color:var(--green-700); font-weight:700; padding:6px 10px; border-radius:999px; font-size:.9rem}
-    .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
-    .btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; border-radius:12px; padding:12px 18px; font-weight:700; border:0; cursor:pointer}
-    .btn-primary{background:var(--blue-700); color:#fff; box-shadow:var(--shadow-1)}
-    .btn-ghost{background:transparent; border:1px solid var(--gray-200); color:var(--blue-900)}
-    .tile{background:#fff; border:1px solid var(--gray-200); border-radius:24px; padding:20px; box-shadow:var(--shadow-2)}
-    section{padding:62px 0}
-    h2{font-size:clamp(1.4rem,1rem + 1.5vw,2rem); margin:0 0 18px}
-    .muted{color:var(--gray-700)}
-    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
-    .card{background:#fff; border:1px solid var(--gray-200); border-radius:14px; padding:20px; box-shadow:var(--shadow-1)}
-    .split{display:grid; grid-template-columns:1fr 1fr; gap:28px}
-    .values{display:grid; grid-template-columns:1fr; gap:14px}
-    .values .item{background:#fff; border:1px solid var(--gray-200); border-radius:10px; padding:18px}
-    .cta-banner{background:linear-gradient(135deg, var(--blue-700), var(--green-500)); color:#fff; border-radius:20px; padding:28px; display:flex; align-items:center; justify-content:space-between; gap:14px}
-    footer{background:#fff; border-top:1px solid var(--gray-200); padding:32px 0; color:var(--gray-700)}
-
-    /* vitrine de tela (mockup simples) */
-    .device{width:min(360px,90%); border:10px solid #0c1a12; border-radius:34px; background:#000; box-shadow:0 12px 30px rgba(0,0,0,.18)}
-    .device img{display:block; width:100%; height:auto; border-radius:24px; background:#000}
-
-    @media (max-width:900px){
-      .hero-card{grid-template-columns:1fr; padding:22px}
-      .grid-3{grid-template-columns:1fr 1fr}
-      .split{grid-template-columns:1fr}
-    }
-    @media (max-width:640px){ .grid-3{grid-template-columns:1fr} }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Prontuário em Dia",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Android",
+    "description": "Organize consultas, exames, vacinas, medicamentos e cuidados da família.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Prontuário em Dia"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL"
+    },
+    "downloadUrl": "https://play.google.com/store/apps/details?id=br.com.prontuarioemdia.app"
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/compact-pages.css?v=20260801-compact-1">
 </head>
-<body>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#top">
-      <img src="logo-full.png" alt="Logo Prontuário em Dia">
-      <span>Prontuário em Dia</span>
-    </a>
-    <nav>
-      <ul>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#recursos">Recursos</a></li>
-        <li><a href="#app">Veja o app</a></li>
-        <li><a href="#missao">Missão & Visão</a></li>
-        <li><a href="#valores">Valores</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#contato">Contato</a></li>
-        <li><a href="politica-de-privacidade.html">Política</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+<body class="page-home">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero-card">
-      <div>
-        <span class="tag">Organize sua saúde</span>
-        <h1>Seu prontuário pessoal, <span style="color:var(--green-500)">em dia</span>.</h1>
-        <p>Centralize consultas, exames, vacinas e medicações. Receba lembretes, acompanhe gastos e cuide melhor de você e de quem você ama.</p>
-
-        <div class="cta">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=br.com.prontuarioemdia.app" target="_blank" rel="noopener">
-            <!-- ícone simples estilo "play" -->
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20V4c0-.6.6-1 1.2-.7l14.7 8.1c.6.3.6 1.2 0 1.5L4.2 20.9C3.6 21.2 3 20.8 3 20z" fill="#fff"/></svg>
-            Baixar (Play Store)
-          </a>
-          <a class="btn btn-ghost" href="#recursos">Saiba mais</a>
-        </div>
-      </div>
-
-      <div class="tile">
-        <img src="logo-icon.png" alt="Ícone do aplicativo">
-      </div>
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span aria-hidden="true">🚀</span>
+      <span>A nova plataforma web está em desenvolvimento.</span>
+      <a href="/lista-de-espera/">Participe da pesquisa</a>
     </div>
-  </section>
+  </div>
 
-  <!-- SOBRE -->
-  <section id="sobre">
-    <div class="container split">
-      <div>
-        <h2>Sobre o aplicativo</h2>
-        <p class="muted">O <strong>Prontuário em Dia</strong> ajuda você a colocar ordem no que mais importa: sua saúde e a de quem você ama. Tudo em um só lugar — simples, seguro e pronto para o seu dia a dia.</p>
-        <ul>
-          <li>🔔 Lembretes de consultas, exames, vacinas e doses</li>
-          <li>📎 Anotações e anexos essenciais sempre à mão</li>
-          <li>💰 Visão financeira dos seus cuidados</li>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="Prontuário em Dia — página inicial">
+        <img src="/assets/logo-full.png" alt="Prontuário em Dia"
+          onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+        <span class="brand__fallback" hidden aria-hidden="true">P+</span>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-label="Abrir menu"
+        aria-expanded="false" data-menu-button>
+        ☰
+      </button>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav__links" data-menu>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#recursos">Recursos</a></li>
+          <li><a href="#proximo-passo">Plataforma web</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="/politica-de-privacidade.html">Privacidade</a></li>
         </ul>
-      </div>
-      <div class="card">
-        <h3>Baixar o app</h3>
-        <p class="muted">Disponível na Play Store.</p>
-        <p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=br.com.prontuarioemdia.app" target="_blank" rel="noopener">Baixar na Play Store</a></p>
-      </div>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- RECURSOS -->
-  <section id="recursos">
-    <div class="container">
-      <h2>Recursos principais</h2>
-      <div class="grid-3">
-        <article class="card"><h3>Consultas</h3><p class="muted">Cadastre especialidade, local e médico, e receba lembretes.</p></article>
-        <article class="card"><h3>Exames</h3><p class="muted">Organize pedidos, preparo e horários. Notificações a tempo.</p></article>
-        <article class="card"><h3>Vacinas</h3><p class="muted">Controle doses e carteirinha com tranquilidade.</p></article>
-        <article class="card"><h3>Tratamentos</h3><p class="muted">Programe cada dose e acompanhe gastos do tratamento.</p></article>
-        <article class="card"><h3>Família & cuidadores</h3><p class="muted">Gerencie a saúde de pessoas sob seus cuidados.</p></article>
-        <article class="card"><h3>Privacidade</h3><p class="muted">Transparência e controle: você decide o que registrar.</p></article>
-      </div>
-    </div>
-  </section>
+  <main id="conteudo">
+    <section class="site-hero">
+      <div class="container site-hero__grid">
+        <div class="site-hero__content">
+          <span class="eyebrow">Disponível para Android</span>
+          <h1>Seu prontuário pessoal, <span>em dia</span>.</h1>
+          <p class="lead">
+            Centralize consultas, exames, vacinas, medicamentos e informações
+            importantes. Receba lembretes e cuide melhor de você, da família e dos pets.
+          </p>
 
-  <!-- VITRINE DO APP -->
-  <section id="app">
-    <div class="container split" style="align-items:center">
-      <div>
-        <h2>Veja o app</h2>
-        <p class="muted">Uma prévia da tela principal do Prontuário em Dia.</p>
-        <div class="cta" style="margin-top:8px">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=br.com.prontuarioemdia.app" target="_blank" rel="noopener">Baixar na Play Store</a>
-          <a class="btn btn-ghost" href="#faq">Tirar dúvidas</a>
+          <div class="btn-row">
+            <a class="btn btn--primary" data-play-store href="#">
+              Baixar na Play Store
+            </a>
+            <a class="btn btn--green" href="/lista-de-espera/">
+              Conhecer a futura plataforma web
+            </a>
+          </div>
+
+          <p class="trust-note">
+            <span aria-hidden="true">🔒</span>
+            No aplicativo Android atual, as informações permanecem armazenadas no
+            próprio dispositivo, conforme a política vigente.
+          </p>
+        </div>
+
+        <div class="phone-stage" aria-label="Prévia ilustrativa do aplicativo">
+          <div class="phone">
+            <div class="phone__screen">
+              <div class="phone__top">
+                <span>Prontuário em Dia</span>
+                <span>09:41</span>
+              </div>
+              <div class="phone__welcome">
+                <span class="small muted">Bom dia</span>
+                <strong>Como estão os cuidados hoje?</strong>
+              </div>
+              <div class="phone__quick-grid">
+                <div class="phone__quick">📅<b>Consultas</b>Próximos compromissos</div>
+                <div class="phone__quick">💊<b>Tratamentos</b>Doses e horários</div>
+                <div class="phone__quick">🔬<b>Exames</b>Pedidos e resultados</div>
+                <div class="phone__quick">💉<b>Vacinas</b>Doses organizadas</div>
+              </div>
+              <div class="phone__event">
+                <strong>Próximo cuidado</strong><br>
+                Consulta de acompanhamento — amanhã, 10h
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="device">
-        <img src="tela-principal.png" alt="Tela principal do aplicativo Prontuário em Dia em um mockup de celular">
+    </section>
+
+    <div class="container stats-strip" aria-label="Destaques do aplicativo">
+      <div class="card"><strong>Organização centralizada</strong><span class="muted small">Menos informações espalhadas.</span></div>
+      <div class="card"><strong>Lembretes importantes</strong><span class="muted small">Mais apoio à rotina de cuidados.</span></div>
+      <div class="card"><strong>Família e pets</strong><span class="muted small">Diferentes prontuários em um só app.</span></div>
+    </div>
+
+    <section class="section" id="sobre">
+      <div class="container grid-2">
+        <div class="section-heading">
+          <span class="eyebrow eyebrow--blue">Sobre o aplicativo</span>
+          <h2>Organização para os cuidados do dia a dia</h2>
+          <p class="lead">
+            O Prontuário em Dia ajuda você a reunir informações importantes
+            de saúde em um só lugar, de maneira simples e acessível.
+          </p>
+        </div>
+
+        <div class="card card--padded">
+          <h3>O aplicativo pode ajudar você a:</h3>
+          <ul class="check-list">
+            <li>Organizar consultas, exames, vacinas e tratamentos.</li>
+            <li>Registrar informações e anexos importantes.</li>
+            <li>Acompanhar medicamentos e datas de validade.</li>
+            <li>Gerenciar os cuidados de familiares e pets.</li>
+            <li>Ter uma visão mais clara dos gastos relacionados à saúde.</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn--primary" data-play-store href="#">Baixar o aplicativo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="recursos">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Recursos principais</span>
+          <h2>Informações importantes sempre organizadas</h2>
+          <p class="lead">Um apoio prático para lembrar, registrar e acompanhar.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">📅</span>
+            <h3>Consultas</h3>
+            <p class="muted">Especialidade, médico, local, recomendações, custos e lembretes.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">🔬</span>
+            <h3>Exames</h3>
+            <p class="muted">Pedidos, preparo, horários, resultados, observações e anexos.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">💉</span>
+            <h3>Vacinas</h3>
+            <p class="muted">Carteirinha, doses aplicadas, datas previstas e comprovantes.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">💊</span>
+            <h3>Tratamentos</h3>
+            <p class="muted">Medicamentos, terapias, injeções, doses e acompanhamento de custos.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">👨‍👩‍👧‍👦</span>
+            <h3>Família e cuidadores</h3>
+            <p class="muted">Prontuários de pessoas sob seus cuidados, organizados por perfil.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">🐾</span>
+            <h3>Pets</h3>
+            <p class="muted">Dados essenciais e histórico dos cuidados dos animais da família.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proximo-passo">
+      <div class="container">
+        <div class="web-callout">
+          <div>
+            <span class="tag">Próximo passo</span>
+            <h2>A nova plataforma web será construída com quem vive a rotina de cuidado.</h2>
+            <p>
+              Queremos compreender como famílias e cuidadores organizam
+              consultas, medicamentos, exames e compartilhamento de informações.
+              A pesquisa ajudará a priorizar o que realmente gera valor.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn--light" href="/lista-de-espera/">
+                Participar e entrar na lista
+              </a>
+            </div>
+          </div>
+
+          <div class="web-callout__points">
+            <div class="web-callout__point">Acesso pelo computador e celular</div>
+            <div class="web-callout__point">Cuidado compartilhado com controle</div>
+            <div class="web-callout__point">Novidades sobre desenvolvimento e lançamento</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="missao">
+      <div class="container grid-2">
+        <article class="card card--padded">
+          <span class="eyebrow eyebrow--blue">Missão</span>
+          <h2>Colocar ordem no que mais importa</h2>
+          <p class="muted">
+            Facilitar a organização dos cuidados com a saúde de quem cuida
+            e de quem é cuidado.
+          </p>
+        </article>
+        <article class="card card--padded">
+          <span class="eyebrow">Visão</span>
+          <h2>Ser referência em cuidado organizado</h2>
+          <p class="muted">
+            Construir um ecossistema pessoal e familiar simples, confiável
+            e integrado à rotina real das pessoas.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="valores">
+      <div class="container">
+        <div class="card value-card">
+          <h2>Organização também é cuidado</h2>
+          <p class="lead">
+            Informações acessíveis ajudam a economizar tempo, reduzir
+            esquecimentos e apoiar decisões mais bem informadas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white faq" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow eyebrow--blue">Perguntas frequentes</span>
+          <h2>Dúvidas comuns</h2>
+        </div>
+
+        <details>
+          <summary>O Prontuário em Dia é gratuito?</summary>
+          <p>O aplicativo Android possui acesso gratuito. Recursos adicionais poderão ser oferecidos futuramente.</p>
+        </details>
+        <details>
+          <summary>Posso cadastrar familiares e pets?</summary>
+          <p>Sim. O aplicativo permite organizar diferentes prontuários sob seus cuidados.</p>
+        </details>
+        <details>
+          <summary>A plataforma web já está disponível?</summary>
+          <p>Ainda não. Ela está em desenvolvimento, e a pesquisa ajudará a definir as prioridades da primeira versão.</p>
+        </details>
+        <details>
+          <summary>Participar da pesquisa tem algum custo?</summary>
+          <p>Não. A participação e a entrada na lista de acesso antecipado são gratuitas.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">Contato</span>
+          <h2>Fale com o Prontuário em Dia</h2>
+          <p class="lead">
+            Dúvidas, sugestões e oportunidades de parceria são bem-vindas.
+          </p>
+        </div>
+        <div class="card card--padded">
+          <h3>E-mail</h3>
+          <p><a href="mailto:prontuarioemdia@gmail.com">prontuarioemdia@gmail.com</a></p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="/lista-de-espera/">Participar da pesquisa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span data-current-year></span> Prontuário em Dia. Todos os direitos reservados.</span>
+      <div class="footer__links">
+        <a href="/politica-de-privacidade.html">Privacidade do aplicativo</a>
+        <a href="/privacidade/lista-de-espera.html">Privacidade da pesquisa</a>
+        <a href="/lista-de-espera/">Lista de espera</a>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <!-- MISSÃO & VISÃO -->
-  <section id="missao">
-    <div class="container split">
-      <div class="card">
-        <h3>Missão</h3>
-        <p>Colocar ordem no que mais importa: sua saúde e a de quem você ama.</p>
-      </div>
-      <div class="card">
-        <h3>Visão</h3>
-        <p>Ser o prontuário pessoal mais confiável do Brasil, referência em cuidado organizado.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- VALORES -->
-  <section id="valores">
-    <div class="container">
-      <h2>Valores</h2>
-      <div class="values">
-        <div class="item">Organização salva tempo, dinheiro e evita erros — estar em dia é cuidado.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="container">
-      <h2>Perguntas frequentes</h2>
-      <details class="card">
-        <summary>O Prontuário em Dia é gratuito?</summary>
-        <p class="muted">Sim. Recursos adicionais poderão ser oferecidos no futuro.</p>
-      </details>
-      <details class="card">
-        <summary>Posso cadastrar familiares?</summary>
-        <p class="muted">Sim, você pode organizar a saúde de pessoas sob seus cuidados.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- CTA FINAL -->
-  <section class="container cta-banner" aria-label="Baixar agora">
-    <div>
-      <h3 style="margin:0 0 6px">Pronto para colocar a saúde <em>em dia</em>?</h3>
-      <div class="muted">Receba lembretes e tenha tudo organizado.</div>
-    </div>
-    <a class="btn" style="background:#fff; color:var(--blue-900); font-weight:800"
-       href="https://play.google.com/store/apps/details?id=br.com.prontuarioemdia.app" target="_blank" rel="noopener">
-      Baixar na Play Store
-    </a>
-  </section>
-
-  <!-- POLÍTICA -->
-  <section id="politica">
-    <div class="container">
-      <h2>Política de Privacidade</h2>
-      <p class="muted">Leia a nossa Política completa, alinhada à LGPD e ao princípio de privacidade por design.</p>
-      <p><a class="btn btn-primary" href="politica-de-privacidade.html">Abrir Política de Privacidade</a></p>
-    </div>
-  </section>
-
-  <!-- CONTATO -->
-  <section id="contato">
-    <div class="container">
-      <h2>Contato</h2>
-      <p>Dúvidas e sugestões: <a href="mailto:prontuarioemdia@gmail.com">prontuarioemdia@gmail.com</a></p>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap">
-    <div style="display:flex; align-items:center; gap:10px">
-      <img src="logo-icon.png" alt="Ícone" style="height:28px; width:auto">
-      <span>© <span id="year"></span> Prontuário em Dia. Todos os direitos reservados.</span>
-    </div>
-    <div><a href="politica-de-privacidade.html">Política de Privacidade</a></div>
-  </div>
-</footer>
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/site.js"></script>
 </body>
 </html>

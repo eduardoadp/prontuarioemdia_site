@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de acesso antecipado — Prontuário em Dia Web</title>
+  <meta name="description" content="Ajude a construir a nova plataforma web do Prontuário em Dia. Participe da pesquisa e entre na lista de acesso antecipado.">
+  <link rel="canonical" href="https://prontuarioemdia.com.br/lista-de-espera/">
+
+  <meta property="og:title" content="Ajude a construir o Prontuário em Dia Web">
+  <meta property="og:description" content="Participe da pesquisa e entre na lista de acesso antecipado.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://prontuarioemdia.com.br/lista-de-espera/">
+  <meta property="og:image" content="https://prontuarioemdia.com.br/assets/images/og-waitlist.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/landing.css">
+  <link rel="stylesheet" href="/assets/css/compact-pages.css?v=20260801-compact-1">
+</head>
+<body class="page-waitlist">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="Voltar ao site Prontuário em Dia">
+        <img src="/assets/logo-full.png" alt="Prontuário em Dia"
+          onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+        <span class="brand__fallback" hidden aria-hidden="true">P+</span>
+      </a>
+
+      <nav aria-label="Navegação da landing page">
+        <ul class="nav__links is-open">
+          <li><a href="#problema">O problema</a></li>
+          <li><a href="#solucao">A proposta</a></li>
+          <li><a href="#participar">Como participar</a></li>
+          <li><a class="btn btn--primary" href="#cadastro">Entrar na lista</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="landing-hero">
+      <div class="container landing-hero__grid">
+        <div class="landing-hero__copy">
+          <span class="eyebrow">Pesquisa de validação • acesso antecipado</span>
+          <h1>Organize e compartilhe o cuidado de <span>quem você ama</span>.</h1>
+          <p class="lead">
+            Consultas, exames, receitas, vacinas e medicamentos não deveriam
+            ficar espalhados entre papéis, mensagens e diferentes celulares.
+          </p>
+          <p class="lead">
+            Estamos desenvolvendo a nova plataforma web do
+            <strong>Prontuário em Dia</strong> e queremos construí-la com
+            pessoas que vivem essa rotina.
+          </p>
+
+          <div class="hero-proof" aria-label="Informações sobre a participação">
+            <div>Pesquisa rápida e gratuita</div>
+            <div>Sem solicitar dados de saúde</div>
+            <div>Possibilidade de testar antes</div>
+          </div>
+        </div>
+
+        <aside class="card form-card waitlist-form" id="cadastro">
+          <span class="eyebrow eyebrow--blue">Lista de acesso antecipado</span>
+          <h2>Conte um pouco sobre seu perfil</h2>
+          <p class="muted">
+            Primeiro registramos seu contato. Em seguida, você responde ao
+            questionário de validação.
+          </p>
+
+          <div class="demo-notice" data-demo-notice hidden>
+            Modo de demonstração ativo: o fluxo funciona, mas as respostas
+            ainda não são enviadas. Configure o Formspree antes da divulgação.
+          </div>
+
+          <form data-form-kind="waitlist" novalidate>
+            <input type="hidden" name="_subject" value="Novo cadastro — Lista Prontuário em Dia Web">
+
+            <div class="field">
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" autocomplete="name"
+                maxlength="100" required>
+            </div>
+
+            <div class="field">
+              <label for="email">Melhor e-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email"
+                maxlength="160" required>
+            </div>
+
+            <div class="field">
+              <label for="profile">Qual situação mais representa você?</label>
+              <select id="profile" name="profile" required>
+                <option value="">Selecione uma opção</option>
+                <option value="Organizo minha própria saúde">Organizo minha própria saúde</option>
+                <option value="Cuido dos meus filhos">Cuido dos meus filhos</option>
+                <option value="Cuido de pais ou familiares idosos">Cuido de pais ou familiares idosos</option>
+                <option value="Compartilho os cuidados com familiares">Compartilho os cuidados com familiares</option>
+                <option value="Sou cuidador profissional">Sou cuidador profissional</option>
+                <option value="Organizo os cuidados dos meus pets">Organizo os cuidados dos meus pets</option>
+                <option value="Outro perfil">Outro perfil</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="consent">
+                <input type="checkbox" name="research_consent"
+                  value="Concordo" required>
+                <span>
+                  Concordo com o uso das informações para participar da pesquisa
+                  e integrar a lista de acesso antecipado, conforme o
+                  <a href="/privacidade/lista-de-espera.html" target="_blank" rel="noopener">
+                    Aviso de Privacidade
+                  </a>.
+                </span>
+              </label>
+            </div>
+
+            <div class="field">
+              <label class="consent">
+                <input type="checkbox" name="updates_consent"
+                  value="Quero receber por e-mail novidades sobre o desenvolvimento e o lançamento da plataforma">
+                <span>
+                  Quero receber por e-mail novidades sobre o desenvolvimento e o lançamento da plataforma.
+                </span>
+              </label>
+            </div>
+
+            <button class="btn btn--primary" type="submit">
+              Entrar na lista e responder à pesquisa
+            </button>
+
+            <p class="form-status" data-form-status role="status"
+              aria-live="polite" hidden></p>
+          </form>
+
+          <p class="form-support">
+            <span aria-hidden="true">🔒</span>
+            Não solicitaremos diagnósticos, exames, medicamentos, documentos
+            médicos ou outros dados de saúde nesta pesquisa.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--white" id="problema">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow eyebrow--blue">Uma rotina conhecida</span>
+          <h2>Cuidar já exige atenção suficiente</h2>
+          <p class="lead">
+            Quando diferentes pessoas participam de um cuidado, as informações
+            podem se perder entre ferramentas, conversas e lembranças.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card pain-card">
+            <span class="icon-box" aria-hidden="true">📄</span>
+            <h3>Documentos espalhados</h3>
+            <p class="muted">Receitas, pedidos e resultados guardados em lugares diferentes.</p>
+          </article>
+          <article class="card pain-card">
+            <span class="icon-box" aria-hidden="true">⏰</span>
+            <h3>Datas e horários</h3>
+            <p class="muted">Consultas, doses e retornos dependentes da memória de alguém.</p>
+          </article>
+          <article class="card pain-card">
+            <span class="icon-box" aria-hidden="true">👥</span>
+            <h3>Cuidado dividido</h3>
+            <p class="muted">Familiares sem uma visão comum sobre o que já aconteceu e o que vem depois.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="solucao">
+      <div class="container solution-panel">
+        <div class="solution-panel__grid">
+          <div class="web-preview" aria-label="Ilustração da futura plataforma web">
+            <div class="web-preview__browser">
+              <div class="web-preview__bar"><span></span><span></span><span></span></div>
+              <div class="web-preview__body">
+                <div class="web-preview__sidebar">
+                  <div></div><div></div><div></div><div></div><div></div>
+                </div>
+                <div class="web-preview__main">
+                  <div class="web-preview__top"></div>
+                  <div class="web-preview__cards">
+                    <div></div><div></div><div></div><div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow">A proposta</span>
+            <h2>Um espaço para organizar e acompanhar o cuidado</h2>
+            <p class="lead">
+              A futura plataforma web poderá reunir informações pessoais e
+              familiares com acesso pelo celular e computador.
+            </p>
+            <ul class="check-list">
+              <li>Prontuários pessoais, familiares e de pets.</li>
+              <li>Consultas, exames, vacinas e tratamentos.</li>
+              <li>Lembretes e acompanhamento de rotinas.</li>
+              <li>Compartilhamento controlado com familiares e cuidadores.</li>
+              <li>Histórico consolidado e visão de gastos.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow eyebrow--blue">Benefícios esperados</span>
+          <h2>Mais clareza para quem cuida</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card benefit-card">
+            <span class="icon-box" aria-hidden="true">🗂️</span>
+            <h3>Organização</h3>
+            <p class="muted">Informações importantes em uma estrutura única e compreensível.</p>
+          </article>
+          <article class="card benefit-card">
+            <span class="icon-box" aria-hidden="true">🤝</span>
+            <h3>Colaboração</h3>
+            <p class="muted">Familiares e cuidadores acompanhando o que for autorizado.</p>
+          </article>
+          <article class="card benefit-card">
+            <span class="icon-box" aria-hidden="true">🧭</span>
+            <h3>Continuidade</h3>
+            <p class="muted">Próximas ações e histórico visíveis para apoiar a rotina.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Para quem estamos construindo</span>
+          <h2>Diferentes formas de cuidar</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card audience-card"><h3>Para você</h3><p class="muted">Quem quer organizar a própria rotina de saúde.</p></article>
+          <article class="card audience-card"><h3>Para famílias</h3><p class="muted">Pais, filhos, irmãos e responsáveis que dividem cuidados.</p></article>
+          <article class="card audience-card"><h3>Para cuidadores</h3><p class="muted">Profissionais que acompanham rotinas e orientações.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="participar">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow eyebrow--blue">Como participar</span>
+          <h2>Uma contribuição simples, em quatro passos</h2>
+        </div>
+
+        <div class="steps">
+          <article class="card step"><h3>Entre na lista</h3><p class="muted">Informe nome, e-mail e seu perfil principal.</p></article>
+          <article class="card step"><h3>Responda à pesquisa</h3><p class="muted">Conte como você organiza os cuidados hoje.</p></article>
+          <article class="card step"><h3>Ajude a priorizar</h3><p class="muted">Indique problemas e funcionalidades mais relevantes.</p></article>
+          <article class="card step"><h3>Acompanhe as novidades</h3><p class="muted">Receba atualizações sobre o desenvolvimento e o lançamento, caso autorize.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2>Antes de participar</h2>
+        </div>
+
+        <details>
+          <summary>A plataforma já está disponível?</summary>
+          <p>A versão web está em desenvolvimento. O aplicativo Android já está disponível na Play Store.</p>
+        </details>
+        <details>
+          <summary>Preciso pagar para participar?</summary>
+          <p>Não. A pesquisa e a entrada na lista são gratuitas.</p>
+        </details>
+        <details>
+          <summary>Vocês pedirão informações sobre doenças ou tratamentos?</summary>
+          <p>Não. A pesquisa aborda hábitos de organização, dificuldades e preferências, sem solicitar dados de saúde.</p>
+        </details>
+        <details>
+          <summary>O cadastro garante acesso imediato?</summary>
+          <p>
+            Não. O cadastro registra seu interesse na lista de acesso antecipado.
+            As novidades sobre o desenvolvimento e o lançamento serão enviadas por e-mail
+            somente para quem marcar a autorização correspondente.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container final-cta">
+        <h2>Ajude a construir uma plataforma realmente útil</h2>
+        <p>
+          Sua experiência pode orientar as decisões da primeira versão web
+          do Prontuário em Dia.
+        </p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn--light" href="#cadastro">Participar da pesquisa</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span data-current-year></span> Prontuário em Dia.</span>
+      <div class="footer__links">
+        <a href="/">Site principal</a>
+        <a href="/privacidade/lista-de-espera.html">Aviso de Privacidade</a>
+        <a href="mailto:prontuarioemdia@gmail.com">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/site.js?v=20260801-privacy-share"></script>
+  <script src="/assets/js/forms.js"></script>
+</body>
+</html>

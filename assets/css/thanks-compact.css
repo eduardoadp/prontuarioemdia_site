@@ -1,0 +1,263 @@
+/*
+  Prontuário em Dia — página de agradecimento compacta
+  Estilos isolados: não alteram a landing page nem o questionário.
+*/
+
+.success-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.success-page .site-header .nav {
+  min-height: 62px;
+}
+
+.success-page .site-header .brand img {
+  height: 34px;
+}
+
+.success-page .site-header .btn {
+  min-height: 42px;
+  padding: 0.65rem 1rem;
+}
+
+.success-page .success-shell {
+  box-sizing: border-box;
+  width: min(calc(100% - 28px), 960px);
+  margin: 14px auto;
+  padding: 18px 24px 16px;
+  text-align: center;
+}
+
+.success-page .success-icon {
+  width: 46px;
+  height: 46px;
+  margin: 0 auto 0.4rem;
+  border-radius: 16px;
+  font-size: 1.65rem;
+}
+
+.success-page .success-shell > .eyebrow {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.72rem;
+}
+
+.success-page .success-shell h1 {
+  max-width: 760px;
+  margin: 0.35rem auto;
+  color: var(--blue-900, #0e3a66);
+  font-size: clamp(1.7rem, 1.35rem + 1.25vw, 2.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.success-page .success-lead {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+
+.success-page .success-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
+  gap: 22px;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.success-page .thank-you-video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: center;
+}
+
+.success-page .thank-you-video h2 {
+  margin: 0 0 0.55rem;
+  color: var(--blue-950, #082d50);
+  font-size: clamp(1.08rem, 0.96rem + 0.45vw, 1.35rem);
+  text-align: center;
+}
+
+.success-page .thank-you-video video {
+  display: block;
+  width: min(100%, 470px);
+  max-height: 265px;
+  margin-inline: auto;
+  border-radius: 12px;
+  background: #0e2033;
+}
+
+.success-page .success-next-steps {
+  display: grid;
+  gap: 10px;
+  align-content: center;
+}
+
+.success-page .success-callout {
+  max-width: 100%;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--blue-100, #e7f0fa);
+  border-radius: 14px;
+  background: var(--blue-050, #f4f8fd);
+  color: var(--blue-950, #082d50);
+  text-align: center;
+}
+
+.success-page .success-callout strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.94rem;
+}
+
+.success-page .success-callout p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.42;
+}
+
+.success-page .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+}
+
+.success-page .social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding: 0.4rem 0.72rem;
+  border: 1px solid var(--line-200, #e5e7eb);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--blue-950, #082d50);
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 6px 14px rgba(14, 58, 102, 0.06);
+}
+
+.success-page .social-link:hover {
+  border-color: var(--blue-600, #2f76b5);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.success-page .social-link__icon {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+
+.success-page .social-link__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.success-page .share-panel {
+  margin: 0;
+  padding: 0;
+  border-top: 0;
+  text-align: center;
+}
+
+.success-page .share-panel strong {
+  display: block;
+  margin-bottom: 0.1rem;
+  color: var(--blue-950, #082d50);
+  font-size: 0.9rem;
+}
+
+.success-page .share-panel p {
+  margin: 0 0 0.45rem;
+  color: var(--ink-600, #4b5563);
+  font-size: 0.8rem;
+  line-height: 1.38;
+}
+
+.success-page .success-actions {
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.success-page .success-actions .btn {
+  min-height: 40px;
+  padding: 0.58rem 0.85rem;
+  font-size: 0.82rem;
+}
+
+.success-page .success-privacy {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.76rem;
+}
+
+.success-page .footer {
+  margin-top: auto;
+}
+
+.success-page .footer__inner {
+  min-height: 38px;
+  padding-block: 0.35rem;
+  font-size: 0.76rem;
+}
+
+@media (min-width: 861px) and (max-height: 760px) {
+  .success-page .success-shell {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 14px;
+    padding-bottom: 12px;
+  }
+
+  .success-page .success-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.45rem;
+  }
+
+  .success-page .thank-you-video video {
+    width: min(100%, 420px);
+    max-height: 236px;
+  }
+
+  .success-page .success-content-grid {
+    margin-top: 10px;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 860px) {
+  .success-page .success-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .success-page .thank-you-video video {
+    width: min(100%, 520px);
+  }
+}
+
+@media (max-width: 560px) {
+  .success-page .success-shell {
+    width: min(calc(100% - 20px), 960px);
+    padding: 16px;
+  }
+
+  .success-page .success-shell h1 {
+    font-size: 1.65rem;
+  }
+
+  .success-page .social-link {
+    flex: 1 1 30%;
+    justify-content: center;
+    padding-inline: 0.45rem;
+  }
+}

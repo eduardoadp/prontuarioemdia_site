@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>Pesquisa de validação — Prontuário em Dia Web</title>
+  <meta name="description" content="Questionário de validação da futura plataforma web do Prontuário em Dia.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/landing.css">
+  <link rel="stylesheet" href="/assets/css/questionnaire-v13.css?v=20260801-layout-2">
+  <link rel="stylesheet" href="/assets/css/compact-pages.css?v=20260801-compact-2">
+</head>
+<body class="page-questionnaire">
+  <a class="skip-link" href="#pesquisa">Ir para a pesquisa</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">
+        <img src="/assets/logo-full.png" alt="Prontuário em Dia"
+          onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+        <span class="brand__fallback" hidden aria-hidden="true">P+</span>
+      </a>
+      <a class="btn btn--ghost" href="/lista-de-espera/">Voltar</a>
+    </div>
+  </header>
+
+  <main class="questionnaire-shell" id="pesquisa">
+    <header class="questionnaire-header">
+      <span class="tag">Etapa 2 de 2</span>
+      <h1>Ajude a construir a futura plataforma web</h1>
+      <p data-questionnaire-greeting>
+        Queremos conhecer um pouco melhor sua rotina de organização e cuidado.
+      </p>
+      <p class="small">
+        Não informe nomes de pacientes, diagnósticos, exames, medicamentos
+        ou outros dados de saúde.
+      </p>
+    </header>
+
+    <div class="demo-notice" data-demo-notice hidden>
+      Modo de demonstração ativo: o questionário pode ser testado, mas as
+      respostas ainda não serão enviadas.
+    </div>
+
+    <form data-form-kind="questionnaire" novalidate>
+      <input type="hidden" name="_subject" value="Pesquisa concluída — Prontuário em Dia Web">
+      <input type="hidden" name="lead_id">
+      <input type="hidden" name="name">
+      <input type="hidden" name="email">
+      <input type="hidden" name="profile">
+      <input type="hidden" name="questionnaire_version" value="1.3">
+
+      <fieldset class="question-block" data-required-check-group>
+        <legend>1. Como você organiza consultas, exames, receitas e tratamentos atualmente?</legend>
+        <p class="question-help">Selecione todas as opções aplicáveis.</p>
+        <div class="choice-list">
+          <label class="choice"><input type="checkbox" name="current_tools" value="Anotações em post-it, bloco de notas ou caderno"><span>Anotações em post-it, bloco de notas ou caderno</span></label>
+          <label class="choice"><input type="checkbox" name="current_tools" value="WhatsApp"><span>WhatsApp</span></label>
+          <label class="choice"><input type="checkbox" name="current_tools" value="Fotos no celular"><span>Fotos no celular</span></label>
+          <label class="choice"><input type="checkbox" name="current_tools" value="Agenda (calendário físico ou no celular)"><span>Agenda (calendário físico ou no celular)</span></label>
+          <label class="choice"><input type="checkbox" name="current_tools" value="Planilha"><span>Planilha</span></label>
+          <label class="choice"><input type="checkbox" name="current_tools" value="Aplicativo" data-reveals="current-tool-app"><span>Aplicativo</span></label>
+          <label class="choice"><input type="checkbox" name="current_tools" value="Portal de plano de saúde, clínica ou laboratório" data-reveals="current-tool-portal"><span>Portal de plano de saúde, clínica ou laboratório</span></label>
+          <label class="choice"><input type="checkbox" name="current_tools" value="Não tenho uma forma organizada"><span>Não tenho uma forma organizada</span></label>
+        </div>
+
+        <div class="conditional-field" id="current-tool-app" hidden>
+          <div class="field">
+            <label for="current_tool_app_name">Qual aplicativo você utiliza?</label>
+            <input id="current_tool_app_name" name="current_tool_app_name" type="text" maxlength="120" disabled>
+          </div>
+        </div>
+
+        <div class="conditional-field" id="current-tool-portal" hidden>
+          <div class="field">
+            <label for="current_tool_portal_name">Qual portal você utiliza?</label>
+            <input id="current_tool_portal_name" name="current_tool_portal_name" type="text" maxlength="120" disabled>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block">
+        <legend>2. Você organiza informações de saúde de quantas pessoas?</legend>
+        <div class="choice-list">
+          <label class="choice"><input type="radio" name="people_count" value="Apenas a minha" required><span>Apenas a minha</span></label>
+          <label class="choice"><input type="radio" name="people_count" value="A minha e mais uma"><span>A minha e mais uma</span></label>
+          <label class="choice"><input type="radio" name="people_count" value="A minha e mais duas"><span>A minha e mais duas</span></label>
+          <label class="choice"><input type="radio" name="people_count" value="A minha e mais três"><span>A minha e mais três</span></label>
+          <label class="choice"><input type="radio" name="people_count" value="A minha e de mais de três pessoas"><span>A minha e de mais de três pessoas</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block">
+        <legend>3. Nos últimos seis meses, você teve dificuldade para encontrar alguma informação de saúde quando precisou?</legend>
+        <div class="choice-list">
+          <label class="choice"><input type="radio" name="difficulty_frequency" value="Nunca" required><span>Nunca</span></label>
+          <label class="choice"><input type="radio" name="difficulty_frequency" value="Uma vez"><span>Uma vez</span></label>
+          <label class="choice"><input type="radio" name="difficulty_frequency" value="Algumas vezes"><span>Algumas vezes</span></label>
+          <label class="choice"><input type="radio" name="difficulty_frequency" value="Frequentemente"><span>Frequentemente</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block">
+        <legend>4. Durante uma consulta médica, para você ou ao acompanhar outra pessoa, você consegue responder facilmente a perguntas sobre alergias, cirurgias, medicamentos de uso contínuo e respectivas doses?</legend>
+        <div class="choice-list">
+          <label class="choice"><input type="radio" name="consultation_information_ready" value="Sim" required><span>Sim</span></label>
+          <label class="choice"><input type="radio" name="consultation_information_ready" value="Não"><span>Não</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block" data-required-check-group data-exclusive-group>
+        <legend>5. Nos últimos seis meses, quais destas situações você vivenciou ao organizar a própria saúde ou os cuidados de outra pessoa?</legend>
+        <p class="question-help">Selecione todas as opções aplicáveis.</p>
+        <div class="choice-list">
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Não encontrei exames ou receitas médicas quando precisei"><span>Não encontrei exames ou receitas médicas quando precisei</span></label>
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Esqueci ou quase perdi agendamentos de consultas ou exames"><span>Esqueci ou quase perdi agendamentos de consultas ou exames</span></label>
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Tive dificuldade para tomar medicamentos nos horários corretos"><span>Tive dificuldade para tomar medicamentos nos horários corretos</span></label>
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Houve falha de comunicação entre familiares ou pessoas que compartilhavam o cuidado"><span>Houve falha de comunicação entre familiares ou pessoas que compartilhavam o cuidado</span></label>
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Não consegui consultar rapidamente o histórico de saúde necessário"><span>Não consegui consultar rapidamente o histórico de saúde necessário</span></label>
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Tive dificuldade para acompanhar os gastos relacionados à saúde"><span>Tive dificuldade para acompanhar os gastos relacionados à saúde</span></label>
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Não vivenciei nenhuma dessas situações" data-exclusive><span>Não vivenciei nenhuma dessas situações</span></label>
+          <label class="choice"><input type="checkbox" name="pain_experiences" value="Outra situação" data-reveals="pain-other"><span>Outra situação</span></label>
+        </div>
+
+        <div class="conditional-field" id="pain-other" hidden>
+          <div class="field">
+            <label for="pain_other_text">Descreva a outra situação</label>
+            <input id="pain_other_text" name="pain_other_text" type="text" maxlength="300" disabled
+              placeholder="Não informe dados pessoais ou dados de saúde.">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block" data-ranking-block hidden>
+        <legend>6. Dentre as situações que você vivenciou, quais foram as que mais incomodaram?</legend>
+        <p class="question-help">Escolha até três, em ordem de importância. O primeiro lugar é obrigatório.</p>
+        <div class="ranking-grid">
+          <div class="field">
+            <label for="pain_rank_1">1º maior incômodo</label>
+            <select id="pain_rank_1" name="pain_rank_1" data-rank-select disabled>
+              <option value="">Selecione</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pain_rank_2">2º maior incômodo — opcional</label>
+            <select id="pain_rank_2" name="pain_rank_2" data-rank-select disabled>
+              <option value="">Selecione</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pain_rank_3">3º maior incômodo — opcional</label>
+            <select id="pain_rank_3" name="pain_rank_3" data-rank-select disabled>
+              <option value="">Selecione</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block" data-impact-block hidden>
+        <legend>7. Em uma escala de 0 a 10, quanto o principal problema selecionado afetou sua rotina ou a organização dos cuidados?</legend>
+        <div class="scale-anchors" aria-hidden="true">
+          <span>0 — Não afetou</span>
+          <span>10 — Afetou muito</span>
+        </div>
+        <div class="scale-list" role="radiogroup" aria-label="Intensidade do impacto de zero a dez">
+          <label><input type="radio" name="pain_impact" value="0" disabled><span>0</span></label>
+          <label><input type="radio" name="pain_impact" value="1" disabled><span>1</span></label>
+          <label><input type="radio" name="pain_impact" value="2" disabled><span>2</span></label>
+          <label><input type="radio" name="pain_impact" value="3" disabled><span>3</span></label>
+          <label><input type="radio" name="pain_impact" value="4" disabled><span>4</span></label>
+          <label><input type="radio" name="pain_impact" value="5" disabled><span>5</span></label>
+          <label><input type="radio" name="pain_impact" value="6" disabled><span>6</span></label>
+          <label><input type="radio" name="pain_impact" value="7" disabled><span>7</span></label>
+          <label><input type="radio" name="pain_impact" value="8" disabled><span>8</span></label>
+          <label><input type="radio" name="pain_impact" value="9" disabled><span>9</span></label>
+          <label><input type="radio" name="pain_impact" value="10" disabled><span>10</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block" data-required-check-group data-exclusive-group>
+        <legend>8. Hoje, com quem seria importante compartilhar um prontuário para acompanhar os cuidados de saúde dessa pessoa?</legend>
+        <p class="question-help">Selecione todas as opções aplicáveis.</p>
+        <div class="choice-list">
+          <label class="choice"><input type="checkbox" name="shared_with" value="Não vejo necessidade de compartilhar no momento" data-exclusive><span>Não vejo necessidade de compartilhar no momento</span></label>
+          <label class="choice"><input type="checkbox" name="shared_with" value="Cônjuge"><span>Cônjuge</span></label>
+          <label class="choice"><input type="checkbox" name="shared_with" value="Filhos"><span>Filhos</span></label>
+          <label class="choice"><input type="checkbox" name="shared_with" value="Irmãos"><span>Irmãos</span></label>
+          <label class="choice"><input type="checkbox" name="shared_with" value="Outros familiares"><span>Outros familiares</span></label>
+          <label class="choice"><input type="checkbox" name="shared_with" value="Cuidador profissional"><span>Cuidador profissional</span></label>
+          <label class="choice"><input type="checkbox" name="shared_with" value="Profissional de saúde"><span>Profissional de saúde</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block" data-max-checks="3" data-required-check-group>
+        <legend>9. Quais funcionalidades seriam mais úteis para você?</legend>
+        <p class="question-help">
+          Escolha no máximo três.
+          <strong data-check-counter>0 de 3 selecionadas</strong>
+        </p>
+        <div class="choice-list">
+          <label class="choice"><input type="checkbox" name="top_features" value="Registro de agendamentos de consultas e exames"><span>Registro de agendamentos de consultas e exames — data, hora, endereço e avaliação do atendimento</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Cadastro de tratamentos e medicamentos"><span>Cadastro de tratamentos e medicamentos, com alertas simplificados de horários</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Lembretes de agendamentos e medicações"><span>Lembretes de consultas, exames, medicamentos e vacinas</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Carteira digital de vacinas"><span>Carteira digital de vacinas</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Documentos e anexos"><span>Documentos e anexos — carteira de saúde, resultados de exames e receitas médicas</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Compartilhamento de prontuário com terceiros"><span>Compartilhamento de prontuário com terceiros para acompanhamento dos cuidados</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Controle de gastos"><span>Controle de gastos</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Histórico consolidado"><span>Histórico consolidado</span></label>
+          <label class="choice"><input type="checkbox" name="top_features" value="Prontuário de pets"><span>Prontuário de pets</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block">
+        <legend>10. Você acredita que uma solução como o Prontuário em Dia pode facilitar a vida de quem busca manter organizados os cuidados com a saúde?</legend>
+        <div class="choice-list">
+          <label class="choice"><input type="radio" name="solution_usefulness" value="Sim" required><span>Sim</span></label>
+          <label class="choice"><input type="radio" name="solution_usefulness" value="Não"><span>Não</span></label>
+        </div>
+      </fieldset>
+
+      <div class="question-block">
+        <div class="field">
+          <label for="comments">11. Há algo importante que a plataforma deveria resolver?</label>
+          <textarea id="comments" name="comments" maxlength="1000"
+            placeholder="Não inclua informações pessoais ou dados de saúde."></textarea>
+          <p class="question-help"><span data-character-count>0</span> de 1.000 caracteres</p>
+        </div>
+      </div>
+
+      <fieldset class="question-block">
+        <legend>12. Você usaria o Prontuário em Dia?</legend>
+        <div class="choice-list">
+          <label class="choice"><input type="radio" name="would_use" value="Sim" required><span>Sim</span></label>
+          <label class="choice"><input type="radio" name="would_use" value="Talvez"><span>Talvez</span></label>
+          <label class="choice"><input type="radio" name="would_use" value="Não"><span>Não</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="question-block" data-adoption-barriers data-max-checks="2" data-required-check-group hidden>
+        <legend>12.1. Quais fatores mais influenciaram sua resposta?</legend>
+        <p class="question-help">
+          Escolha no máximo dois.
+          <strong data-check-counter>0 de 2 selecionadas</strong>
+        </p>
+        <div class="choice-list">
+          <label class="choice"><input type="checkbox" name="adoption_barriers" value="Ainda não entendi claramente como funcionaria" disabled><span>Ainda não entendi claramente como funcionaria</span></label>
+          <label class="choice"><input type="checkbox" name="adoption_barriers" value="Não considero esse problema relevante para mim" disabled><span>Não considero esse problema relevante para mim</span></label>
+          <label class="choice"><input type="checkbox" name="adoption_barriers" value="Já utilizo outra solução" disabled><span>Já utilizo outra solução</span></label>
+          <label class="choice"><input type="checkbox" name="adoption_barriers" value="Tenho preocupação com privacidade e segurança" disabled><span>Tenho preocupação com privacidade e segurança</span></label>
+          <label class="choice"><input type="checkbox" name="adoption_barriers" value="Dependeria das funcionalidades disponíveis" disabled><span>Dependeria das funcionalidades disponíveis</span></label>
+          <label class="choice"><input type="checkbox" name="adoption_barriers" value="Dependeria do preço" disabled><span>Dependeria do preço</span></label>
+          <label class="choice"><input type="checkbox" name="adoption_barriers" value="Outro motivo" data-reveals="adoption-other" disabled><span>Outro motivo</span></label>
+        </div>
+
+        <div class="conditional-field" id="adoption-other" hidden>
+          <div class="field">
+            <label for="adoption_other_text">Descreva o outro motivo</label>
+            <input id="adoption_other_text" name="adoption_other_text" type="text" maxlength="300" disabled>
+          </div>
+        </div>
+      </fieldset>
+
+      <button class="btn btn--primary submit-questionnaire" type="submit">
+        Concluir pesquisa
+      </button>
+
+      <p class="form-status" data-form-status role="status"
+        aria-live="polite" hidden></p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span data-current-year></span> Prontuário em Dia.</span>
+      <div class="footer__links">
+        <a href="/privacidade/lista-de-espera.html">Aviso de Privacidade</a>
+        <a href="mailto:prontuarioemdia@gmail.com">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/site.js"></script>
+  <script src="/assets/js/forms.js"></script>
+</body>
+</html>
