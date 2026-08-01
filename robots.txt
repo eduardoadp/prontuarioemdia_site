@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prontuarioemdia.com.br/sitemap.xml

@@ -1,0 +1,274 @@
+/*
+  Prontuário em Dia — Questionário e página de agradecimento
+  Arquivo independente para restaurar o layout mesmo se landing.css estiver em cache ou ausente.
+*/
+
+.questionnaire-shell {
+  width: min(calc(100% - 32px), 920px);
+  margin: 42px auto 72px;
+}
+
+.questionnaire-header {
+  margin: 0 0 1.25rem;
+  padding: clamp(1.35rem, 4vw, 2.3rem);
+  border-radius: var(--radius-xl, 24px);
+  color: #fff;
+  background: linear-gradient(135deg, var(--blue-950, #0e3a66), var(--blue-700, #1f5c97));
+  box-shadow: var(--shadow-md, 0 18px 42px rgba(14, 58, 102, 0.14));
+}
+
+.questionnaire-header h1 {
+  margin: 0.5rem 0 0.75rem;
+  color: #fff;
+  font-size: clamp(2rem, 1.35rem + 2.1vw, 3.15rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.questionnaire-header p {
+  max-width: 760px;
+  margin: 0.45rem 0 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.questionnaire-header .small {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.questionnaire-shell form {
+  display: grid;
+  gap: 1rem;
+}
+
+.question-block {
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.2rem, 3vw, 1.8rem);
+  border: 1px solid var(--line-200, #e5e7eb);
+  border-radius: var(--radius-lg, 18px);
+  background: #fff;
+  box-shadow: var(--shadow-sm, 0 8px 22px rgba(14, 58, 102, 0.07));
+}
+
+/* O float faz o legend participar do fluxo interno do cartão, sem ficar sobre a borda. */
+fieldset.question-block > legend {
+  float: left;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 1rem;
+  padding: 0;
+  color: var(--ink-800, #1f2937);
+  font-size: 1.04rem;
+  font-weight: 800;
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+
+fieldset.question-block > legend + * {
+  clear: both;
+}
+
+.question-block > h2 {
+  margin: 0 0 0.65rem;
+  color: var(--ink-800, #1f2937);
+  font-size: 1.04rem;
+  line-height: 1.42;
+}
+
+.question-help {
+  margin: 0 0 0.9rem;
+  color: var(--ink-600, #4b5563);
+  font-size: 0.9rem;
+}
+
+.question-block .choice-list {
+  clear: both;
+}
+
+.conditional-field {
+  clear: both;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--blue-100, #dbeafe);
+  border-radius: var(--radius-md, 14px);
+  background: var(--blue-050, #f3f8fd);
+}
+
+.ranking-grid {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.scale-anchors {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  color: var(--ink-600, #4b5563);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.scale-list {
+  display: grid;
+  grid-template-columns: repeat(11, minmax(42px, 1fr));
+  gap: 0.45rem;
+}
+
+.scale-list label {
+  cursor: pointer;
+}
+
+.scale-list input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scale-list span {
+  display: grid;
+  place-items: center;
+  min-height: 46px;
+  border: 1px solid var(--line-300, #d1d5db);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--blue-950, #0e3a66);
+  font-weight: 800;
+  transition: 0.16s ease;
+}
+
+.scale-list label:hover span,
+.scale-list input:focus-visible + span {
+  border-color: var(--blue-600, #2f76b5);
+  background: var(--blue-050, #f3f8fd);
+}
+
+.scale-list input:checked + span {
+  border-color: var(--blue-700, #1f5c97);
+  color: #fff;
+  background: var(--blue-700, #1f5c97);
+  box-shadow: 0 7px 16px rgba(31, 92, 151, 0.18);
+}
+
+.submit-questionnaire {
+  width: 100%;
+  min-height: 54px;
+  font-size: 1rem;
+}
+
+/* Página de agradecimento */
+.success-shell {
+  box-sizing: border-box;
+  width: min(calc(100% - 32px), 880px);
+  margin: 56px auto 72px;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  text-align: center;
+}
+
+.success-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 1.2rem;
+  border-radius: 24px;
+  background: var(--green-100, #e8f6ec);
+  color: var(--green-800, #217a35);
+  font-size: 2.25rem;
+  font-weight: 900;
+}
+
+.success-shell h1 {
+  max-width: 780px;
+  margin: 0.55rem auto 0.85rem;
+  font-size: clamp(2rem, 1.4rem + 2.5vw, 3.7rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.success-lead {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.thank-you-video {
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--line-200, #e5e7eb);
+  border-radius: var(--radius-lg, 18px);
+  background: var(--surface-soft, #f7f9fc);
+  text-align: left;
+}
+
+.thank-you-video__heading {
+  margin-bottom: 1rem;
+}
+
+.thank-you-video__heading h2 {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.85rem);
+}
+
+.thank-you-video video {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  border-radius: 14px;
+  background: #0e2033;
+  box-shadow: var(--shadow-sm, 0 8px 22px rgba(14, 58, 102, 0.08));
+}
+
+.thank-you-video .small {
+  margin: 0.75rem 0 0;
+}
+
+.success-callout,
+.share-panel {
+  margin-top: 1.2rem;
+  text-align: left;
+}
+
+.success-actions {
+  justify-content: center;
+}
+
+.success-privacy {
+  margin-top: 1.4rem;
+}
+
+@media (max-width: 760px) {
+  .questionnaire-shell {
+    width: min(calc(100% - 24px), 920px);
+    margin-top: 24px;
+  }
+
+  .questionnaire-header {
+    border-radius: 18px;
+  }
+
+  .question-block {
+    padding: 1.05rem;
+    border-radius: 16px;
+  }
+
+  .scale-list {
+    grid-template-columns: repeat(6, minmax(42px, 1fr));
+  }
+
+  .scale-list label:last-child {
+    grid-column: auto;
+  }
+
+  .success-shell {
+    width: min(calc(100% - 24px), 880px);
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .scale-list {
+    grid-template-columns: repeat(4, minmax(42px, 1fr));
+  }
+}

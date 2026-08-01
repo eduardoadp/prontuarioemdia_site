@@ -1,0 +1,537 @@
+/*
+  Prontuário em Dia — compactação segura das páginas extensas
+  Carregado por último e limitado às classes page-home, page-waitlist,
+  page-questionnaire e page-privacy. Não afeta a página de agradecimento.
+*/
+
+/* Cabeçalho mais enxuto nas páginas longas */
+.page-home .nav,
+.page-waitlist .nav,
+.page-questionnaire .nav,
+.page-privacy .nav {
+  min-height: 64px;
+}
+
+.page-home .brand img,
+.page-waitlist .brand img,
+.page-questionnaire .brand img,
+.page-privacy .brand img {
+  height: 34px;
+}
+
+.page-home .brand__fallback,
+.page-waitlist .brand__fallback,
+.page-questionnaire .brand__fallback,
+.page-privacy .brand__fallback {
+  width: 38px;
+  height: 38px;
+}
+
+.page-home .nav__links a,
+.page-waitlist .nav__links a {
+  padding: 0.52rem 0.66rem;
+  font-size: 0.9rem;
+}
+
+.page-home .btn,
+.page-waitlist .btn,
+.page-questionnaire .btn,
+.page-privacy .btn {
+  min-height: 44px;
+  padding: 0.66rem 0.96rem;
+}
+
+/* Página institucional */
+.page-home .site-hero {
+  padding: 58px 0 46px;
+}
+
+.page-home .site-hero__grid {
+  gap: clamp(1.5rem, 4vw, 3.4rem);
+}
+
+.page-home .site-hero h1 {
+  font-size: clamp(2.25rem, 1.5rem + 2.8vw, 3.85rem);
+  margin-bottom: 0.72rem;
+}
+
+.page-home .site-hero .lead,
+.page-home .site-hero p {
+  margin-bottom: 0.75rem;
+}
+
+.page-home .phone-stage {
+  min-height: 390px;
+}
+
+.page-home .phone {
+  width: min(286px, 82vw);
+}
+
+.page-home .phone__screen {
+  min-height: 360px;
+  padding: 0.9rem;
+}
+
+.page-home .phone__welcome {
+  margin: 1rem 0 0.72rem;
+}
+
+.page-home .phone__quick {
+  min-height: 72px;
+  padding: 0.58rem;
+}
+
+.page-home .stats-strip {
+  margin-top: -22px;
+  gap: 0.75rem;
+}
+
+.page-home .stats-strip .card {
+  padding: 0.9rem 1rem;
+}
+
+.page-home .section {
+  padding: 50px 0;
+}
+
+.page-home .section--compact {
+  padding: 34px 0;
+}
+
+.page-home .section-heading {
+  margin-bottom: 1.25rem;
+}
+
+.page-home .section-heading h2 {
+  margin-bottom: 0.55rem;
+}
+
+.page-home .card--padded,
+.page-home .feature-card,
+.page-home .value-card {
+  padding: 1.05rem;
+}
+
+.page-home .feature-card .icon-box {
+  width: 38px;
+  height: 38px;
+  margin-bottom: 0.58rem;
+}
+
+.page-home .feature-card h3,
+.page-home .feature-card p {
+  margin-bottom: 0.42rem;
+}
+
+.page-home .web-callout {
+  padding: clamp(1.25rem, 3vw, 2.1rem);
+  gap: 1.35rem;
+}
+
+.page-home .web-callout__points {
+  gap: 0.5rem;
+}
+
+.page-home .web-callout__point {
+  padding: 0.68rem 0.82rem;
+}
+
+.page-home .footer {
+  padding: 24px 0;
+}
+
+/* Lista de espera / landing de validação */
+.page-waitlist .landing-hero {
+  padding: 42px 0 36px;
+}
+
+.page-waitlist .landing-hero__grid {
+  gap: clamp(1.5rem, 3.6vw, 3rem);
+}
+
+.page-waitlist .landing-hero__copy {
+  padding-top: 0.25rem;
+}
+
+.page-waitlist .landing-hero h1 {
+  font-size: clamp(2.15rem, 1.45rem + 2.8vw, 3.65rem);
+  margin-bottom: 0.72rem;
+}
+
+.page-waitlist .landing-hero .lead {
+  margin-bottom: 0.72rem;
+  line-height: 1.5;
+}
+
+.page-waitlist .hero-proof {
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.page-waitlist .hero-proof div {
+  padding: 0.62rem;
+  font-size: 0.8rem;
+}
+
+.page-waitlist .form-card {
+  padding: 1.25rem;
+}
+
+.page-waitlist .waitlist-form {
+  top: 78px;
+}
+
+.page-waitlist .waitlist-form h2 {
+  margin: 0.45rem 0 0.55rem;
+  font-size: 1.4rem;
+}
+
+.page-waitlist .waitlist-form > p {
+  margin-bottom: 0.75rem;
+}
+
+.page-waitlist .field {
+  gap: 0.28rem;
+  margin-bottom: 0.72rem;
+}
+
+.page-waitlist .field input,
+.page-waitlist .field select,
+.page-waitlist .field textarea {
+  min-height: 43px;
+  padding: 0.62rem 0.7rem;
+}
+
+.page-waitlist .consent {
+  gap: 0.52rem;
+  font-size: 0.86rem;
+  line-height: 1.42;
+}
+
+.page-waitlist .form-support {
+  margin-top: 0.65rem;
+}
+
+.page-waitlist .section {
+  padding: 44px 0;
+}
+
+.page-waitlist .section--compact {
+  padding: 30px 0;
+}
+
+.page-waitlist .section-heading {
+  margin-bottom: 1.15rem;
+}
+
+.page-waitlist .section-heading h2 {
+  margin-bottom: 0.52rem;
+  font-size: clamp(1.65rem, 1.25rem + 1.2vw, 2.25rem);
+}
+
+.page-waitlist .section-heading .lead {
+  font-size: 1.05rem;
+}
+
+.page-waitlist .pain-card,
+.page-waitlist .benefit-card,
+.page-waitlist .audience-card,
+.page-waitlist .step {
+  padding: 1rem;
+}
+
+.page-waitlist .icon-box {
+  width: 38px;
+  height: 38px;
+  margin-bottom: 0.55rem;
+}
+
+.page-waitlist .pain-card h3,
+.page-waitlist .benefit-card h3,
+.page-waitlist .audience-card h3,
+.page-waitlist .step h3,
+.page-waitlist .pain-card p,
+.page-waitlist .benefit-card p,
+.page-waitlist .audience-card p,
+.page-waitlist .step p {
+  margin-bottom: 0.38rem;
+}
+
+.page-waitlist .solution-panel {
+  padding: clamp(1.15rem, 3vw, 2rem);
+}
+
+.page-waitlist .solution-panel__grid {
+  gap: 1.4rem;
+}
+
+.page-waitlist .web-preview__body {
+  min-height: 250px;
+}
+
+.page-waitlist .web-preview__main,
+.page-waitlist .web-preview__sidebar {
+  padding: 0.72rem;
+}
+
+.page-waitlist .web-preview__top {
+  height: 42px;
+  margin-bottom: 0.6rem;
+}
+
+.page-waitlist .web-preview__cards div {
+  min-height: 62px;
+}
+
+.page-waitlist .steps {
+  gap: 0.72rem;
+}
+
+.page-waitlist .step::before {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 0.55rem;
+}
+
+.page-waitlist .faq details {
+  padding: 0.75rem 0.9rem;
+}
+
+.page-waitlist .faq details + details {
+  margin-top: 0.52rem;
+}
+
+.page-waitlist .faq details p {
+  margin-top: 0.55rem;
+}
+
+.page-waitlist .final-cta {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.page-waitlist .final-cta h2,
+.page-waitlist .final-cta p {
+  margin-bottom: 0.65rem;
+}
+
+.page-waitlist .footer {
+  padding: 24px 0;
+}
+
+/* Questionário: preserva todos os campos, mas reduz vazios e agrupa opções curtas */
+.page-questionnaire .questionnaire-shell {
+  width: min(calc(100% - 30px), 960px);
+  margin: 24px auto 48px;
+}
+
+.page-questionnaire .questionnaire-header {
+  margin-bottom: 0.82rem;
+  padding: 1.25rem 1.4rem;
+}
+
+.page-questionnaire .questionnaire-header h1 {
+  margin: 0.35rem 0 0.52rem;
+  font-size: clamp(1.85rem, 1.45rem + 1.6vw, 2.65rem);
+}
+
+.page-questionnaire .questionnaire-header p {
+  margin-top: 0.3rem;
+  line-height: 1.48;
+}
+
+.page-questionnaire .questionnaire-shell form {
+  gap: 0.72rem;
+}
+
+.page-questionnaire .question-block {
+  padding: 0.92rem 1.05rem;
+  border-radius: 15px;
+}
+
+.page-questionnaire fieldset.question-block > legend {
+  float: left;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 0.62rem;
+  padding: 0;
+  font-size: 0.99rem;
+  line-height: 1.34;
+}
+
+.page-questionnaire fieldset.question-block > legend + * {
+  clear: both;
+}
+
+.page-questionnaire .question-block > h2 {
+  margin-bottom: 0.5rem;
+  font-size: 0.99rem;
+}
+
+.page-questionnaire .question-help {
+  margin-bottom: 0.62rem;
+  font-size: 0.84rem;
+}
+
+.page-questionnaire .choice-list {
+  gap: 0.42rem;
+}
+
+.page-questionnaire .choice {
+  gap: 0.52rem;
+  padding: 0.56rem 0.68rem;
+  line-height: 1.38;
+}
+
+.page-questionnaire .choice input[type="checkbox"],
+.page-questionnaire .choice input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  flex-basis: 18px;
+}
+
+/* Perguntas de escolha única e listas curtas lado a lado no desktop */
+.page-questionnaire fieldset.question-block:not([data-required-check-group]) > .choice-list,
+.page-questionnaire .question-block:has(input[name="current_tools"]) > .choice-list,
+.page-questionnaire .question-block:has(input[name="shared_with"]) > .choice-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.page-questionnaire .conditional-field {
+  margin-top: 0.65rem;
+  padding: 0.72rem;
+}
+
+.page-questionnaire .field {
+  gap: 0.28rem;
+  margin-bottom: 0.7rem;
+}
+
+.page-questionnaire .field input,
+.page-questionnaire .field select,
+.page-questionnaire .field textarea {
+  min-height: 43px;
+  padding: 0.6rem 0.7rem;
+}
+
+.page-questionnaire .field textarea {
+  min-height: 88px;
+}
+
+.page-questionnaire .ranking-grid {
+  gap: 0.58rem;
+}
+
+.page-questionnaire .scale-anchors {
+  margin-bottom: 0.5rem;
+}
+
+.page-questionnaire .scale-list {
+  gap: 0.35rem;
+}
+
+.page-questionnaire .scale-list span {
+  min-height: 40px;
+}
+
+.page-questionnaire .submit-questionnaire {
+  min-height: 48px;
+}
+
+/* Aviso de privacidade: mais compacto, sem sacrificar legibilidade */
+.page-privacy .legal-content {
+  width: min(calc(100% - 30px), 960px);
+  margin: 26px auto 44px;
+  padding: 1.55rem 2rem;
+}
+
+.page-privacy .legal-content h1 {
+  margin: 0.55rem 0 0.65rem;
+  font-size: clamp(1.9rem, 1.5rem + 1.5vw, 2.75rem);
+  line-height: 1.12;
+}
+
+.page-privacy .legal-content h2 {
+  margin: 1.25rem 0 0.45rem;
+  font-size: 1.2rem;
+}
+
+.page-privacy .legal-content p {
+  margin-bottom: 0.62rem;
+  line-height: 1.52;
+}
+
+.page-privacy .legal-content ul {
+  margin-bottom: 0.72rem;
+  padding-left: 1.35rem;
+}
+
+.page-privacy .legal-content li {
+  margin-bottom: 0.26rem;
+  line-height: 1.46;
+}
+
+.page-privacy .legal-content .callout {
+  padding: 0.85rem 1rem;
+  margin: 0.75rem 0;
+}
+
+.page-privacy .footer {
+  padding: 22px 0;
+}
+
+@media (max-width: 900px) {
+  .page-home .section,
+  .page-waitlist .section {
+    padding: 42px 0;
+  }
+
+  .page-questionnaire fieldset.question-block:not([data-required-check-group]) > .choice-list,
+  .page-questionnaire .question-block:has(input[name="current_tools"]) > .choice-list,
+  .page-questionnaire .question-block:has(input[name="shared_with"]) > .choice-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .page-home .nav,
+  .page-waitlist .nav,
+  .page-questionnaire .nav,
+  .page-privacy .nav {
+    min-height: 60px;
+  }
+
+  .page-home .site-hero,
+  .page-waitlist .landing-hero {
+    padding: 38px 0 34px;
+  }
+
+  .page-home .section,
+  .page-waitlist .section {
+    padding: 38px 0;
+  }
+
+  .page-waitlist .form-card {
+    padding: 1rem;
+  }
+
+  .page-questionnaire .questionnaire-shell {
+    width: min(calc(100% - 20px), 960px);
+    margin-top: 16px;
+  }
+
+  .page-questionnaire .questionnaire-header {
+    padding: 1.05rem;
+  }
+
+  .page-questionnaire .question-block {
+    padding: 0.85rem;
+  }
+
+  .page-privacy .legal-content {
+    width: min(calc(100% - 20px), 960px);
+    margin-top: 16px;
+    padding: 1.1rem;
+  }
+}
